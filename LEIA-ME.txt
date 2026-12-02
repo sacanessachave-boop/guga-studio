@@ -1,9 +1,0 @@
-ARQUIVOS DO SITE — PIPOCA GOURMET LUCRATIVA
-
-1. Extraia esta pasta do arquivo ZIP.
-2. Envie para o repositório do GitHub o arquivo index.html e a pasta fotos inteira.
-3. Mantenha a estrutura: index.html na raiz e as quatro imagens dentro de fotos/.
-4. Não envie apenas o index.html: as imagens da galeria dependem da pasta fotos.
-5. Não apague os outros arquivos que já existem no seu repositório.
-
-O index.html foi mantido como recuperado. As imagens foram incluídas para atender aos quatro caminhos fotos/ usados por ele.
